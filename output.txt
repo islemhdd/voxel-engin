@@ -1,0 +1,7 @@
+pg. init()
+
+pg.display.gl_set_attribute(pg.GL_CONTEXT_MAJOR_VERSION, 3)
+pg.display.gl_set_attribute(pg.Gl_CONTEXT_MINOR_VERSION, 3)
+
+FRCS a ICC aie ee ee Saran AEE pg.GL_CONTEXT_PROFILE_CORE)
+pg.display.gl_set_attribute(pg.GL_DEPTH_SIZE, 24l)
